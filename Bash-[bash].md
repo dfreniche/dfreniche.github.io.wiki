@@ -1,12 +1,3 @@
----
-date: 2019-06-01
-title: Bash
-description: "Bash scripting"
-tags: [bash]
-
----
-
-
 ## Run command after n seconds
 
 Open will start after two secs without blocking execution
