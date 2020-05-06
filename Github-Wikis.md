@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/10045517/embedding-images-inside-a-github-wiki-gollum-repository
