@@ -1,10 +1,3 @@
----
-date: 2019-06-01
-title: DOS
-description: ""
-tags: [DOS]
-
----
 ## DOS GAMES
 
 [Games](dos-games.md)
@@ -29,14 +22,17 @@ Source: https://superuser.com/questions/342433/how-to-create-an-empty-floppy-ima
 
 ---
 
+```
 mount C  /Users/dfreniche/Desktop/MSDOS
 
 Unmount drive A
 
 mount -U A
+```
 
 ---
 
+```
 [autoexec]
 # Lines in this section will be run at startup.
 # You can put your MOUNT lines here.
@@ -44,10 +40,14 @@ mount -U A
 mount c: e:\dosbox
 mount d d:\ -t cdrom
 mount a: a:\
-
+```
 
 ---
 
 HJSplit
 
 http://hjsplit.org/dos/
+
+---
+
+tags: Retro, MSDOS, DOS
